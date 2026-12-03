@@ -63,4 +63,4 @@ Visit the **CoreGold Official Platform**: [https://app.coregold.io/signup?invite
 ## Get Started
 
 👉 **[Register on CoreGold Official Site & Issue Your Virtual Card](https://app.coregold.io/signup?invite_code=ADvlj9b)**
-<img width="1983" height="793" alt="image" src="https://github.com/user-attachments/assets/8655df3d-7207-4586-8f51-64c4f4be5c62" />
+ <img width="1344" height="756" alt="4" src="https://github.com/user-attachments/assets/6966d771-edd2-4f97-9405-5585ea96d26e" />
